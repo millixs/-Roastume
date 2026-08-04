@@ -1,4 +1,4 @@
-# Roastumé : - AI-powered resume analyzer with ATS scoring, actionable feedback, and intelligent bullet-point rewrites
+# Roastumé : - AI-Powered Resume Analyzer & ATS Optimizer
 
 > Upload your resume, get an instant ATS score, actionable feedback, and AI-rewritten bullet points. Then track every iteration until you're interview-ready.
 
@@ -20,15 +20,6 @@ Turn a static PDF into a measurable, improvable document with version history an
 Roastumé is a full-stack web application that helps job seekers improve their resumes against Applicant Tracking Systems (ATS). Upload a PDF, and the app extracts the text, runs a structured AI analysis via Google Gemini, and returns a 0–100 ATS score with a detailed breakdown, prioritized issues, strengths, keyword gaps, and rewritten bullet points you can apply in one click.
 
 Most resume tools give generic advice or a single score with no way to iterate. Roastumé treats your resume as a living document: every upload creates **Version 1**, every applied rewrite creates a new version, and every analysis is stored so you can compare diffs, watch your score evolve on a chart, and export a polished PDF when you're done.
-
-| Layer | Responsibility |
-|---|---|
-| `frontend/AIResumeChecker/` | React SPA — landing page, dashboard, resume analysis UI, PDF export |
-| `backend/src/server.js` | Express API entry point — routes, middleware, MongoDB connection |
-| `backend/src/services/geminiService.js` | Structured ATS analysis via Google Gemini (score, issues, rewrites) |
-| `backend/src/services/pdfService.js` | PDF text extraction on upload |
-| `backend/src/services/diffService.js` | Line-by-line diff between resume versions |
-| `backend/src/models/` | Mongoose schemas — `User`, `Resume`, `ResumeVersion`, `Analysis` |
 
 ---
 
@@ -81,7 +72,7 @@ Score gauge, breakdown by keywords/formatting/impact/clarity, issues list, keywo
 
 ---
 
-## Feature List
+## Features
 
 ### Landing Page (`/`)
 
@@ -89,14 +80,6 @@ Score gauge, breakdown by keywords/formatting/impact/clarity, issues list, keywo
 - Feature grid — ATS scoring, AI rewrites, keyword optimization, version history, diff comparison, analytics, PDF export
 - Step-by-step **How It Works** section
 - Benefits, testimonials, and sign-up CTA
-- Responsive navbar with login / register links
-
-### Authentication (`/login`, `/register`)
-
-- Email + password registration and login
-- JWT stored in HTTP-only cookies (`arr_token`)
-- Protected app routes — unauthenticated users are redirected to login
-- Profile name and password updates from Settings
 
 ### Dashboard (`/dashboard`)
 
@@ -105,7 +88,6 @@ Score gauge, breakdown by keywords/formatting/impact/clarity, issues list, keywo
 - **Profile card** — resume count, rewrite count, analysis count
 - **Version stack** — latest iterations across all resumes
 - **Activity feed** — recent uploads, analyses, and rewrites
-- **Keep Sharp card** — quick tips and next actions
 - Empty state with guided first-upload CTA for new users
 
 ### Resumes (`/resumes`)
@@ -119,12 +101,7 @@ Score gauge, breakdown by keywords/formatting/impact/clarity, issues list, keywo
 
 - Optional **target role** input — tailors keyword analysis to a specific job
 - **Run analysis** — triggers Gemini-powered ATS evaluation (rate-limited)
-- **Tabs:**
-  - **Score** — ATS gauge (0–100) + four-dimension breakdown (keywords, formatting, impact, clarity)
-  - **Issues** — 5 prioritized fixable problems with severity and suggested fixes
-  - **Strengths** — 5 evidence-backed positives
-  - **Keywords** — present vs. missing keyword chips
-  - **Rewrites** — 5–10 weak bullets rewritten with rationale; select and apply in bulk
+- Tabbed results view (score, issues, strengths, keywords, rewrites) — full detail in [How It Works](#how-it-works)
 - **Version switcher** — jump between V1, V2, V3…
 - **Diff view** — line-by-line comparison between any two versions
 - **Apply rewrites** — creates a new version and auto re-analyzes to show score change
@@ -143,30 +120,11 @@ Score gauge, breakdown by keywords/formatting/impact/clarity, issues list, keywo
 - Top recurring issues and most-improved resume highlights
 - Keyword coverage summary across all documents
 
-### Versions (`/versions`)
+### Versions & History (`/versions`, `/history`)
 
-- Unified list of every resume iteration (uploads + rewrites)
-- Filter by source type: All / Uploads / Rewrites
-- Search by resume title or version label
-- Click through to the parent resume detail page
-
-### History (`/history`)
-
-- Chronological activity timeline grouped by day (Today, Yesterday, etc.)
-- Filter by event type: All / Uploads / Analyses / Rewrites
-- Each event links back to the relevant resume
-
-### Settings (`/settings`)
-
-- **Profile** — update display name
-- **Security** — change password
-- **Appearance** — light / dark theme toggle (persisted via `ThemeContext`)
-
-### App Shell (shared layout)
-
-- Collapsible sidebar navigation with hover-expand labels
-- Top bar with command palette, notifications, and theme controls
-- Toast notifications for success / error feedback
+- Unified list of every resume iteration (uploads + rewrites), plus a chronological activity timeline
+- Filter by type (Uploads / Rewrites / Analyses) or search by resume title
+- Every entry links back to the parent resume
 
 ---
 
