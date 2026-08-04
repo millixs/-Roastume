@@ -1,7 +1,6 @@
-# Roastumé
-AI-powered resume analyzer with ATS scoring, actionable feedback, and intelligent bullet-point rewrites
+# Roastumé : - AI-powered resume analyzer with ATS scoring, actionable feedback, and intelligent bullet-point rewrites
 
-> Upload your resume, get an instant ATS score, actionable feedback, and AI-rewritten bullet points — then track every iteration until you're interview-ready.
+> Upload your resume, get an instant ATS score, actionable feedback, and AI-rewritten bullet points. Then track every iteration until you're interview-ready.
 
 **Score it. Fix it. Track it. Export it.**
 
@@ -448,26 +447,5 @@ With both servers running (`backend` on `:8000`, frontend on `:5173`):
 
 ---
 
-## API Overview
-
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/api/auth/register` | Create account |
-| `POST` | `/api/auth/login` | Sign in, set JWT cookie |
-| `POST` | `/api/auth/logout` | Clear session cookie |
-| `GET` | `/api/auth/me` | Current user profile |
-| `POST` | `/api/resumes` | Upload PDF, create V1 |
-| `GET` | `/api/resumes` | List user's resumes |
-| `GET` | `/api/resumes/:id` | Resume + version list |
-| `POST` | `/api/resumes/:id/analyze` | Run Gemini ATS analysis |
-| `POST` | `/api/resumes/:id/apply-rewrites` | Apply bullet rewrites, create new version |
-| `GET` | `/api/resumes/:id/diff` | Diff between two versions |
-| `GET` | `/api/dashboard` | Dashboard KPIs and charts data |
-| `GET` | `/api/insights` | Cross-resume analytics |
-| `GET` | `/api/versions` | All versions across resumes |
-| `GET` | `/api/history` | Activity timeline |
-| `GET` | `/api/health` | Health check |
-
-All resume, dashboard, insights, versions, and history routes require authentication.
 
 
