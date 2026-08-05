@@ -28,7 +28,7 @@ Most resume tools give generic advice or a single score with no way to iterate. 
 ![Roastumé Demo](application_screenshots/demo.gif)
 
 <p align="center">
-  <a href="https://roastume-nine.vercel.app/">Roastumé-Live Demo</a>
+  <a href="https://roastume-nine.vercel.app/">Roastumé in Action</a>
 </p>
 
 ---
