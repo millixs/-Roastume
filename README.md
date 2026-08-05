@@ -408,7 +408,6 @@ With both servers running (`backend` on `:8000`, frontend on `:5173`):
 
 <p align="center">
   Built by <a href="https://github.com/millixs"><strong>Milli Sood</strong></a> ·
-  <a href="https://roastume-nine.vercel.app/">Live Demo</a>
 </p>
 
 
