@@ -4,8 +4,6 @@
 
 **Score it. Fix it. Track it. Export it.**
 
-Turn a static PDF into a measurable, improvable document with version history and analytics built in.
-
 [![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)](https://expressjs.com/)
