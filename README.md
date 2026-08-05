@@ -1,4 +1,4 @@
-# Roastumé : - AI-Powered Resume Analyzer & ATS Optimizer
+# Roastumé — AI Resume Analyzer & ATS Optimizer
 
 > Upload your resume, get an instant ATS score, actionable feedback, and AI-rewritten bullet points. Then track every iteration until you're interview-ready.
 
@@ -25,50 +25,55 @@ Most resume tools give generic advice or a single score with no way to iterate. 
 
 ## Project Showcase
 
-> **demo video here**
+![Roastumé Demo](application_screenshots/demo.gif)
 
-<!-- Replace the placeholder below with your video embed or link -->
-<!-- Example (YouTube): [![Roastumé Demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID) -->
-<!-- Example (local file): https://github.com/user/repo/assets/... -->
-
-**[▶ Watch the full walkthrough](#)** *(link your video here)*
-
-A quick tour of the app:
-
-1. **Landing page** — product overview, features, and how-it-works flow
-2. **Upload & analyze** — drag-and-drop a PDF, set an optional target role, run ATS analysis
-3. **Review feedback** — score breakdown, issues, strengths, keywords, and AI bullet rewrites
-4. **Apply rewrites** — one-click apply creates a new version and re-analyzes automatically
-5. **Track progress** — dashboard charts, cross-resume insights, version history, and activity timeline
-6. **Export** — download the improved resume as a formatted PDF
+<p align="center">
+  <a href="https://roastume-nine.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-roastume--nine.vercel.app-646CFF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
+  </a>
+</p>
 
 ---
 
 ## Screenshots
 
-> Place screenshots in an `application_screenshots/` folder at the repo root and update the paths below.
-
-### Landing page
-
-![Landing page](application_screenshots/landing.png)
-
-Hero section, feature grid, how-it-works steps, and call-to-action for new users.
-
----
-
 ### Dashboard
 
 ![Dashboard](application_screenshots/dashboard.png)
 
-ATS score KPIs, score evolution chart, profile stats, recent version stack, and activity feed.
+Your home base after signing in : ATS score KPIs, a score evolution chart, profile stats (resumes, rewrites, analyses), a version stack of recent iterations, and a live activity feed of uploads and analyses.
 
 ---
 
-### Resume analysis
+### Resumes
 
-![Resume analysis](application_screenshots/resume-detail.png)
+![Resumes](application_screenshots/resumes.png)
 
-Score gauge, breakdown by keywords/formatting/impact/clarity, issues list, keyword chips, and AI bullet rewrites with apply controls.
+Upload new PDFs via drag-and-drop and browse all saved resumes in one place. Each row shows the title, latest ATS score, and last-updated time, click through to run analysis or apply AI rewrites.
+
+---
+
+### Insights
+
+![Insights](application_screenshots/insights.png)
+
+Cross-resume analytics at a glance. Average and best ATS scores, a chronological score trend chart, top recurring issues, and keyword coverage patterns aggregated across every analysis you've run.
+
+---
+
+### Versions
+
+![Versions](application_screenshots/versions.png)
+
+Every resume iteration in a single searchable list. Filter by uploads vs. AI rewrites, search by title or version label, and jump directly to any version's detail page.
+
+---
+
+### History
+
+![History](application_screenshots/history.png)
+
+A chronological activity timeline grouped by day. Uploads, analyses, and rewrites are each tagged and filterable so you can trace exactly when and how your resume improved over time.
 
 ---
 
@@ -100,7 +105,7 @@ Score gauge, breakdown by keywords/formatting/impact/clarity, issues list, keywo
 ### Resume Detail (`/resumes/:id`)
 
 - Optional **target role** input — tailors keyword analysis to a specific job
-- **Run analysis** — triggers Gemini-powered ATS evaluation (rate-limited)
+- **Run analysis** — triggers Gemini powered ATS evaluation (rate-limited)
 - Tabbed results view (score, issues, strengths, keywords, rewrites) — full detail in [How It Works](#how-it-works)
 - **Version switcher** — jump between V1, V2, V3…
 - **Diff view** — line-by-line comparison between any two versions
@@ -405,5 +410,9 @@ With both servers running (`backend` on `:8000`, frontend on `:5173`):
 
 ---
 
+<p align="center">
+  Built by <a href="https://github.com/millixs"><strong>Milli Sood</strong></a> ·
+  <a href="https://roastume-nine.vercel.app/">Live Demo</a>
+</p>
 
 
